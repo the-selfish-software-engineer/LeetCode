@@ -1,6 +1,6 @@
 class Solution {
     public int minStartValue(int[] nums) {
-            int[] prefix = new int[nums.length]; 
+        int[] prefix = new int[nums.length]; 
         prefix[0] = nums[0];
         int min = prefix[0];
         for(int i=1;i<prefix.length;i++){
